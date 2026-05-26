@@ -1,0 +1,140 @@
+# ==============================================================================
+# NEXUS ADVANCED RAG - SYSTEM MASTER GITIGNORE
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Environment Secrets & Encryption (NEVER COMMIT)
+# ------------------------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+*.env
+*.pem
+*.key
+*.pub
+*.cert
+*.crt
+*.pfx
+
+# ------------------------------------------------------------------------------
+# 2. Local Database Engine Instances & Data Dumps
+# ------------------------------------------------------------------------------
+# In-app local databases, indices, and volatile storages
+nexus/app/data/
+nexus/app/output/
+*.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.index.json
+*.csc.index.npy
+*.sqlite3
+
+# Redis dump files
+dump.rdb
+appendonly.aof
+
+# ------------------------------------------------------------------------------
+# 3. Python Backend Runtime Assets (FastAPI / LangChain)
+# ------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+.venv/
+ENV/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing, Coverage & Profiling logs
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+htmlcov/
+密log/
+*.log
+.pypy_debug
+
+# ------------------------------------------------------------------------------
+# 4. Frontend Web App Engine Runtime Assets (Next.js / Node)
+# ------------------------------------------------------------------------------
+# Dependencies
+nexus/frontend/node_modules/
+node_modules/
+jspm_packages/
+
+# Next.js Build Output Artifacts
+nexus/frontend/.next/
+.next/
+nexus/frontend/out/
+out/
+
+# Front-end build & linting cache entries
+.eslintcache
+.stylelintcache
+.turbo/
+.vercel/
+.parcel-cache
+
+# TypeScript incremental compilation tracking logs
+*.tsbuildinfo
+
+# ------------------------------------------------------------------------------
+# 5. Native Operating System & Editor Settings
+# ------------------------------------------------------------------------------
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/code-workspace
+.history/
+*.code-workspace
+
+# JetBrains / PyCharm
+.idea/
+
+# Mac OS System Junk
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows System Junk
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
