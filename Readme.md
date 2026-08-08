@@ -345,7 +345,7 @@ MIN_RERANK_SCORE=0.30
 ### 1. Clone
 
 ```bash
-git clone https://github.com/yourusername/nexus-advanced-rag.git
+git clone https://github.com/Aravind9788/NexusAI-HyperRAG-Advanced-RAG-.git
 cd nexus-advanced-rag
 ```
 
